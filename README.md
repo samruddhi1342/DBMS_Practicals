@@ -1,1 +1,1 @@
-# DBMS_PRACTICAL
+# DBMS_Practicals
